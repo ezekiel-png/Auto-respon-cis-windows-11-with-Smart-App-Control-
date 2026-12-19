@@ -1,0 +1,24 @@
+=========================================================
+AUTO KUESIONER CIS - INSTITUT TEKNOLOGI DEL
+
+SYARAT UTAMA:
+• Browser Google Chrome wajib sudah terpasang di laptop.
+
+PILIH SALAH SATU FOLDER SESUAI KONDISI WINDOWS KAMU:
+
+[OPSI 1] Folder "1_Versi_Aplikasi_EXE"
+-> Cocok untuk Windows 10 atau Windows 11 yang TIDAK mengaktifkan Smart App Control (tidak perlu instal Python).
+1. Buka folder "1_Versi_Aplikasi_EXE".
+2. Klik 2 kali file "AutoKuesionerCIS.exe".
+3. Jika muncul layar biru "Windows protected your PC", klik tulisan "More info" lalu klik "Run anyway".
+4. Masukkan Username CIS, Password CIS, dan pilih skala jawaban (SS / S / CS / TS / STS).
+[OPSI 2] Folder "2_Versi_Skrip_SmartAppControl"
+-> Cocok jika file .exe pada Opsi 1 diblokir oleh Smart App Control Windows 11.
+1. Pastikan Python sudah terpasang di laptop (bisa diunduh gratis dari Microsoft Store atau python.org).
+2. Buka folder "2_Versi_Skrip_SmartAppControl".
+3. Klik 2 kali file "Install_dan_Jalankan.bat".
+4. Tunggu proses instalasi selesai otomatis, lalu masukkan Username, Password, dan skala jawaban.
+KEAMANAN & PRIVASI:
+• Aplikasi berjalan 100% secara lokal di laptop masing-masing.
+• Username dan password tidak disimpan atau dikirim ke pihak mana pun.
+=========================================================
